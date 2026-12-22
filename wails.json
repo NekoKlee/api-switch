@@ -1,0 +1,11 @@
+{
+  "name": "api-switch",
+  "outputfilename": "api-switch",
+  "frontend:install": "npm ci --no-audit --no-fund",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "NekoKlee"
+  }
+}
